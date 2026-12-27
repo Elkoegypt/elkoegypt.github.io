@@ -58,7 +58,7 @@ main,.site-header{position:relative;z-index:1}
 .result h2{margin:0 0 4px;font-size:15px;font-weight:800;letter-spacing:-.01em}
 .result .sub{margin:0 0 12px;font-size:12.5px;color:rgba(251,249,245,.66)}
 .link-row{display:block}
-#linkOut{width:100%;padding:12px 13px;border-radius:12px;border:1px solid rgba(251,249,245,.22);background:rgba(251,249,245,.08);color:var(--ivory);font-size:12px;direction:ltr;text-align:left;font-weight:600;text-overflow:ellipsis}
+#linkOut{display:block;width:100%;padding:11px 13px;border-radius:12px;border:1px solid rgba(251,249,245,.22);background:rgba(251,249,245,.08);color:var(--ivory);font-size:12px;line-height:1.55;direction:ltr;text-align:left;font-weight:600;font-family:"IBM Plex Sans",ui-monospace,SFMono-Regular,Menlo,monospace;resize:none;overflow:hidden;word-break:break-all;white-space:pre-wrap}
 #copyBtn{border:0;border-radius:12px;background:var(--ivory);color:var(--green-900);padding:13px 16px;font-weight:800;font-size:14px;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px}
 #copyBtn.ok{background:var(--mint);color:var(--green-950)}
 .actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
@@ -107,7 +107,7 @@ main,.site-header{position:relative;z-index:1}
     <h2 id="rTitle"></h2>
     <p class="sub" id="rSub"></p>
     <div class="link-row">
-      <input id="linkOut" type="text" readonly aria-label="link">
+      <textarea id="linkOut" rows="2" readonly aria-label="link"></textarea>
     </div>
     <div class="actions">
       <button type="button" id="copyBtn"></button>
