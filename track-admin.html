@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>try{if(localStorage.getItem("elko_lang_v1")==="en"){document.documentElement.lang="en";document.documentElement.dir="ltr";}}catch(e){}</script>
+<link rel="preload" href="fonts/plex-sans-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plex-sans-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+<title>لوحة التتبع · ELKO</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0C3327">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23F2764C'/%3E%3Ccircle cx='23' cy='23' r='6' fill='%23FFFAF4'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url("fonts/plex-sans-latin.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/plex-sans-arabic-400.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/plex-sans-arabic-500.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/plex-sans-arabic-600.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/plex-sans-arabic-700.woff2") format("woff2")}
+:root{--green-950:#08281E;--green-900:#0C3327;--green-700:#124A38;--ivory:#FBF9F5;--sand:#F2EDE4;--sand-2:#E9E2D5;--coral:#F2764C;--coral-700:#D9603A;--amber:#F2BD63;--mint:#91BF88;--ink:#14211C;--muted:#6B7A72;--line:#E3DCCE;--radius:18px;--shadow:0 1px 2px rgba(8,40,30,.06),0 10px 24px -12px rgba(8,40,30,.18)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+[dir="rtl"] body{font-family:"IBM Plex Sans Arabic","IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.7}
+button,input{font-family:inherit;font-size:inherit;color:inherit}
+button{cursor:pointer}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px;border-radius:6px}
+.gummy-surface{position:fixed;top:0;right:0;bottom:0;left:0;z-index:0;pointer-events:none;background-color:var(--ivory);background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27240%27%20height%3D%27240%27%20viewBox%3D%270%200%20240%20240%27%3E%3Cg%20transform%3D%27translate%28118.5%2045.5%29%20rotate%28-19%29%20scale%280.91%29%27%20fill%3D%27%23F2764C%27%20fill-opacity%3D%270.17%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28124.2%20114.6%29%20rotate%280%29%20scale%280.97%29%27%20fill%3D%27%2391BF88%27%20fill-opacity%3D%270.18%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28130.9%20154.3%29%20rotate%28-14%29%20scale%280.81%29%27%20fill%3D%27%23DD7FA0%27%20fill-opacity%3D%270.17%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%2822.9%20159.0%29%20rotate%28-9%29%20scale%280.75%29%27%20fill%3D%27%23F2BD63%27%20fill-opacity%3D%270.2%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%2881.7%20-2.4%29%20rotate%28-8%29%20scale%280.76%29%27%20fill%3D%27%230C3327%27%20fill-opacity%3D%270.09%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%2881.7%20237.6%29%20rotate%28-8%29%20scale%280.76%29%27%20fill%3D%27%230C3327%27%20fill-opacity%3D%270.09%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28185.7%20158.0%29%20rotate%2815%29%20scale%281.00%29%27%20fill%3D%27%23F2764C%27%20fill-opacity%3D%270.17%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%2855.4%2022.4%29%20rotate%289%29%20scale%280.83%29%27%20fill%3D%27%23DD7FA0%27%20fill-opacity%3D%270.17%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%2810.9%20192.5%29%20rotate%28-13%29%20scale%280.97%29%27%20fill%3D%27%2391BF88%27%20fill-opacity%3D%270.18%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28250.9%20192.5%29%20rotate%28-13%29%20scale%280.97%29%27%20fill%3D%27%2391BF88%27%20fill-opacity%3D%270.18%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%2828.3%20-3.9%29%20rotate%28-12%29%20scale%280.90%29%27%20fill%3D%27%23F2BD63%27%20fill-opacity%3D%270.2%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%2828.3%20236.1%29%20rotate%28-12%29%20scale%280.90%29%27%20fill%3D%27%23F2BD63%27%20fill-opacity%3D%270.2%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28179.3%2076.4%29%20rotate%2810%29%20scale%281.00%29%27%20fill%3D%27%230C3327%27%20fill-opacity%3D%270.09%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28204.0%2025.3%29%20rotate%28-4%29%20scale%280.97%29%27%20fill%3D%27%23F2764C%27%20fill-opacity%3D%270.17%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28-10.2%2048.1%29%20rotate%28-5%29%20scale%280.75%29%27%20fill%3D%27%23DD7FA0%27%20fill-opacity%3D%270.17%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28229.8%2048.1%29%20rotate%28-5%29%20scale%280.75%29%27%20fill%3D%27%23DD7FA0%27%20fill-opacity%3D%270.17%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28165.7%20123.1%29%20rotate%28-19%29%20scale%280.96%29%27%20fill%3D%27%2391BF88%27%20fill-opacity%3D%270.18%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28114.0%20218.5%29%20rotate%28-22%29%20scale%280.78%29%27%20fill%3D%27%23F2BD63%27%20fill-opacity%3D%270.2%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28214.0%20176.0%29%20rotate%28-4%29%20scale%281.01%29%27%20fill%3D%27%23F2764C%27%20fill-opacity%3D%270.17%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%2844.7%20184.7%29%20rotate%28-23%29%20scale%281.03%29%27%20fill%3D%27%230C3327%27%20fill-opacity%3D%270.09%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28229.2%202.0%29%20rotate%289%29%20scale%280.72%29%27%20fill%3D%27%23F2BD63%27%20fill-opacity%3D%270.2%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28229.2%20242.0%29%20rotate%289%29%20scale%280.72%29%27%20fill%3D%27%23F2BD63%27%20fill-opacity%3D%270.2%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate%28193.2%20206.8%29%20rotate%282%29%20scale%280.97%29%27%20fill%3D%27%23DD7FA0%27%20fill-opacity%3D%270.17%27%3E%3Ccircle%20cx%3D%27-4.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%274.6%27%20cy%3D%27-10.5%27%20r%3D%272.4%27%2F%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27-6.6%27%20r%3D%275.2%27%2F%3E%3Cellipse%20cx%3D%27-6.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%276.4%27%20cy%3D%27-1%27%20rx%3D%272.1%27%20ry%3D%273.6%27%2F%3E%3Cellipse%20cx%3D%270%27%20cy%3D%273%27%20rx%3D%276.2%27%20ry%3D%277.4%27%2F%3E%3Cellipse%20cx%3D%27-3.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3Cellipse%20cx%3D%273.4%27%20cy%3D%279.6%27%20rx%3D%272.8%27%20ry%3D%273.2%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");background-repeat:repeat;background-size:240px 240px;background-position:0 0}
+main,.site-header{position:relative;z-index:1}
+.wrap{width:100%;max-width:620px;margin:0 auto;padding:0 20px}
+.site-header{position:sticky;top:0;z-index:40;background:var(--ivory);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;text-decoration:none;padding:4px 0}
+.brand img{width:104px;height:auto}
+.header-right{display:flex;align-items:center;gap:8px;flex:none}
+.lang-switch{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1px solid var(--line);background:#fff;border-radius:999px;flex:none}
+.lang-switch button{border:0;background:none;padding:6px 7px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.04em;line-height:1;color:var(--muted)}
+.lang-switch button[aria-pressed="true"]{background:var(--green-900);color:var(--ivory)}
+.head{padding:26px 0 2px}
+.head h1{margin:0;font-size:clamp(23px,6vw,30px);line-height:1.2;letter-spacing:-.02em;font-weight:800;color:var(--green-900)}
+.head p{margin:8px 0 0;font-size:14px;color:var(--muted);max-width:40ch}
+.card{margin:16px 0 0;padding:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.field-label{display:block;font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:7px}
+.field-label span{font-weight:500;color:var(--muted)}
+#orderNo{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--ivory);font-weight:700;letter-spacing:.02em;direction:ltr;text-align:start}
+#orderNo::placeholder{font-weight:500;color:#A7B0AA;letter-spacing:0}
+.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.stage-btn{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 6px 12px;background:var(--ivory);border:2px solid var(--line);border-radius:14px;font-weight:800;font-size:13.5px;color:var(--muted);transition:border-color .18s ease,background .18s ease,color .18s ease,transform .12s ease}
+.stage-btn:active{transform:translateY(1px)}
+.stage-btn svg{width:26px;height:26px}
+.stage-btn[aria-pressed="true"]{border-color:var(--coral);background:#FFF3EC;color:var(--coral-700);box-shadow:0 10px 20px -14px rgba(242,118,76,.9)}
+.stage-btn[aria-pressed="true"] svg{color:var(--coral)}
+.stage-num{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+.result{margin:14px 0 0;padding:18px;background:var(--green-900);color:var(--ivory);border-radius:var(--radius);box-shadow:0 14px 30px -18px rgba(8,40,30,.8)}
+.result[hidden]{display:none}
+.result h2{margin:0 0 4px;font-size:15px;font-weight:800;letter-spacing:-.01em}
+.result .sub{margin:0 0 12px;font-size:12.5px;color:rgba(251,249,245,.66)}
+.link-row{display:block}
+#linkOut{width:100%;padding:12px 13px;border-radius:12px;border:1px solid rgba(251,249,245,.22);background:rgba(251,249,245,.08);color:var(--ivory);font-size:12px;direction:ltr;text-align:left;font-weight:600;text-overflow:ellipsis}
+#copyBtn{border:0;border-radius:12px;background:var(--ivory);color:var(--green-900);padding:13px 16px;font-weight:800;font-size:14px;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+#copyBtn.ok{background:var(--mint);color:var(--green-950)}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.actions #openBtn{grid-column:1/-1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:12px;padding:13px 16px;font-weight:800;font-size:14px;border:1px solid transparent;text-decoration:none;transition:background .15s ease}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-wa{background:#25D366;color:#08281E}
+.btn-wa:hover{background:#2ee06f}
+.btn-ghost{background:transparent;color:var(--ivory);border-color:rgba(251,249,245,.28)}
+.btn-ghost:hover{background:rgba(251,249,245,.08)}
+.hint{margin:12px 0 0;font-size:12px;line-height:1.7;color:rgba(251,249,245,.62)}
+.empty{margin:16px 0 0;padding:16px;border:1px dashed var(--line);border-radius:var(--radius);text-align:center;font-size:13.5px;color:var(--muted);background:rgba(255,255,255,.6)}
+.foot{margin:26px 0 0;text-align:center;font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:700;color:var(--muted);direction:ltr}
+@media(max-width:380px){.brand img{width:86px}.stage-btn{font-size:12.5px;padding:12px 4px 10px}}
+</style>
+</head>
+<body>
+<div class="gummy-surface" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="ELKO"><img src="assets/elko-logo.png" alt="ELKO"></a>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language / اللغة">
+        <button type="button" data-lang="ar" aria-pressed="true" title="العربية">AR</button>
+        <button type="button" data-lang="en" aria-pressed="false" title="English">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="head">
+    <h1 id="ttl">لوحة التتبع</h1>
+    <p id="sub"></p>
+  </section>
+  <section class="card">
+    <label class="field-label" for="orderNo" id="lblOrder"></label>
+    <input id="orderNo" type="text" inputmode="numeric" autocomplete="off" maxlength="24" placeholder="1042">
+    <div class="stages" role="group" id="stages">
+      <button type="button" class="stage-btn" data-s="1" aria-pressed="false"><span class="stage-num">01</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M4 20V10l5 3V10l5 3V7l6 4v9"/><path d="M8 20v-3M13 20v-3M18 20v-3"/></svg><span class="sl"></span></button>
+      <button type="button" class="stage-btn" data-s="2" aria-pressed="false"><span class="stage-num">02</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17h1.5l1.6-5.4A2 2 0 0 1 7 10.2h10a2 2 0 0 1 1.9 1.4L20.5 17H22"/><path d="M5 17V8h6l3 2h3"/><circle cx="7.5" cy="19" r="1.8"/><circle cx="16.5" cy="19" r="1.8"/></svg><span class="sl"></span></button>
+      <button type="button" class="stage-btn" data-s="3" aria-pressed="false"><span class="stage-num">03</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><path d="m9.2 10.2 2 2 3.6-3.6"/></svg><span class="sl"></span></button>
+    </div>
+  </section>
+  <p class="empty" id="empty"></p>
+  <section class="result" id="result" hidden>
+    <h2 id="rTitle"></h2>
+    <p class="sub" id="rSub"></p>
+    <div class="link-row">
+      <input id="linkOut" type="text" readonly aria-label="link">
+    </div>
+    <div class="actions">
+      <button type="button" id="copyBtn"></button>
+      <a class="btn btn-wa" id="waBtn" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.2-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.2 0 1.3.9 2.5 1 2.7.1.2 1.7 2.7 4.2 3.7 2.1.8 2.5.7 3 .6.4 0 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3Z"/></svg><span id="waLabel"></span></a>
+      <a class="btn btn-ghost" id="openBtn" href="#" target="_blank" rel="noopener"><span id="openLabel"></span></a>
+    </div>
+    <p class="hint" id="hint"></p>
+  </section>
+  <p class="foot">ELKO</p>
+</main>
+<script>
+(function(){
+  "use strict";
+  var LKEY="elko_lang_v1";
+  var T={
+    ar:{
+      title:"لوحة التتبع",
+      sub:"اختار المرحلة وهتلاقي لينك جاهز تبعته للعميل على واتساب.",
+      order:"رقم الطلب <span>(اختياري)</span>",
+      stages:["المصنع","الشحن","الوصول"],
+      empty:"اختار مرحلة من التلاتة فوق.",
+      rTitle:"لينك العميل",
+      rSub:"افتحه أو ابعته على واتساب.",
+      copy:"نسخ",copied:"تم النسخ ✓",
+      wa:"ابعته واتساب",
+      open:"افتح اللينك",
+      hint:"اللينك بيحمل رقم الطلب والمرحلة، والعميل بيشوف صفحة التتبع على طول. غيّر المرحلة وبعت لينك جديد في أي وقت."
+    },
+    en:{
+      title:"Tracking control",
+      sub:"Pick a stage and get a link you can send to the customer on WhatsApp.",
+      order:"Order number <span>(optional)</span>",
+      stages:["Factory","Shipping","Arriving"],
+      empty:"Pick one of the three stages above.",
+      rTitle:"Customer link",
+      rSub:"Open it or send it on WhatsApp.",
+      copy:"Copy",copied:"Copied ✓",
+      wa:"Send on WhatsApp",
+      open:"Open link",
+      hint:"The link carries the order number and the stage, and the customer sees the tracking page straight away. Change the stage and send a new link any time."
+    }
+  };
+  var lang="ar";
+  try{lang=localStorage.getItem(LKEY)==="en"?"en":"ar";}catch(e){}
+  var $=function(id){return document.getElementById(id);};
+  var base=new URL("track.html",location.href);
+  var cur=0;
+  var orderInput=$("orderNo"),result=$("result"),linkOut=$("linkOut"),empty=$("empty");
+
+  function buildLink(){
+    var u=new URL(base.href);
+    var o=orderInput.value.replace(/[^0-9A-Za-z_-]/g,"").slice(0,24);
+    if(o)u.searchParams.set("o",o);
+    if(cur)u.searchParams.set("s",String(cur));
+    return u.href;
+  }
+  function waMessage(){
+    var L=T[lang];
+    var o=orderInput.value.replace(/[^0-9A-Za-z_-]/g,"").slice(0,24);
+    var link=buildLink();
+    if(lang==="ar"){
+      return o?("أهلاً 👋 ده لينك تتبع طلبك رقم "+o+" من ELKO:\n"+link):("أهلاً 👋 ده لينك تتبع طلبك من ELKO:\n"+link);
+    }
+    return o?("Hi 👋 here is the tracking link for your ELKO order "+o+":\n"+link):("Hi 👋 here is the tracking link for your ELKO order:\n"+link);
+  }
+  function refresh(){
+    var L=T[lang];
+    document.title=L.title+" · ELKO";
+    $("ttl").textContent=L.title;
+    $("sub").textContent=L.sub;
+    $("lblOrder").innerHTML=L.order;
+    document.querySelectorAll(".stage-btn").forEach(function(b){
+      var s=parseInt(b.dataset.s,10);
+      b.querySelector(".sl").textContent=L.stages[s-1];
+      b.setAttribute("aria-pressed",s===cur?"true":"false");
+    });
+    $("empty").textContent=L.empty;
+    $("rTitle").textContent=L.rTitle;
+    $("rSub").textContent=L.rSub;
+    $("waLabel").textContent=L.wa;
+    $("openLabel").textContent=L.open;
+    $("hint").textContent=L.hint;
+    if(!$("copyBtn").classList.contains("ok"))$("copyBtn").textContent=L.copy;
+    var has=cur>0;
+    result.hidden=!has;
+    empty.hidden=has;
+    if(has){
+      linkOut.value=buildLink();
+      $("waBtn").href="https://wa.me/?text="+encodeURIComponent(waMessage());
+      $("openBtn").href=buildLink();
+    }
+  }
+  document.querySelectorAll(".stage-btn").forEach(function(b){
+    b.addEventListener("click",function(){
+      cur=parseInt(b.dataset.s,10);
+      refresh();
+      if(cur)result.scrollIntoView({behavior:"smooth",block:"nearest"});
+    });
+  });
+  orderInput.addEventListener("input",function(){if(cur)refresh();});
+  $("copyBtn").addEventListener("click",function(){
+    var btn=this,val=linkOut.value;
+    var done=function(){btn.classList.add("ok");btn.textContent=T[lang].copied;setTimeout(function(){btn.classList.remove("ok");btn.textContent=T[lang].copy;},1800);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(val).then(done,function(){linkOut.select();document.execCommand("copy");done();});
+    }else{linkOut.select();try{document.execCommand("copy");}catch(e){}done();}
+  });
+  document.querySelector(".lang-switch").addEventListener("click",function(e){
+    var b=e.target.closest("button[data-lang]");
+    if(!b)return;
+    lang=b.dataset.lang==="en"?"en":"ar";
+    try{localStorage.setItem(LKEY,lang);}catch(err){}
+    document.documentElement.lang=lang;
+    document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+    document.querySelectorAll(".lang-switch button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.lang===lang?"true":"false");});
+    refresh();
+  });
+  if(lang==="en"){document.documentElement.lang="en";document.documentElement.dir="ltr";document.querySelectorAll(".lang-switch button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.lang==="en"?"true":"false");});}
+  refresh();
+})();
+</script>
+</body>
+</html>
